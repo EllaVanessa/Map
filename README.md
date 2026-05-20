@@ -23,7 +23,8 @@ Fonctionnalités réalisées :
 
 Une clé API Google Maps a été générée via Google Cloud Platform puis ajoutée dans le projet Android.
 
-<img width="724" height="337" alt="Capture d&#39;écran 2026-05-20 151925" src="https://github.com/user-attachments/assets/e60cf627-664f-43ad-81e6-affb4691e58d" />
+<img width="723" height="337" alt="image" src="https://github.com/user-attachments/assets/58467d4e-da9a-492f-80c0-cf678d8c38db" />
+
 
 
 ---
